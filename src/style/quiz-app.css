@@ -1,0 +1,138 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  background: url(https://png.pngtree.com/thumb_back/fh260/background/20230715/pngtree-school-classroom-with-chalkboard-and-desk-in-3d-rendering-image_3850971.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  /* background: linear-gradient(135deg, #8b3cf6, #ec4899); */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+h1{
+  text-align: center;
+  margin-bottom: 16px;
+  color: white;
+  font-weight: 700;
+}
+.quiz-app {
+  width: 100%;
+  max-width: 360px;
+  padding: 16px;
+}
+
+.quiz-card {
+  background: linear-gradient(to right, #c0a093, #C19A6B);
+  border-radius: 20px;
+  padding: 20px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.question-count {
+  font-size: 16px;
+  font-weight: 600;
+  color: black;
+}
+
+.question-text {
+  margin: 18px 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #333;
+}
+
+.options {
+  list-style: none;
+  padding: 0;
+}
+
+.option {
+  border: 2px solid #eee;
+  border-radius: 14px;
+  padding: 12px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.option.selected {
+  border-color: #6d4a3c;
+  background: #f4efff;
+}
+
+.option input {
+  display: none;
+}
+
+.nav-btns {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 18px;
+}
+
+.nav-btn {
+  padding: 10px 18px;
+  border-radius: 12px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  background: linear-gradient(to right, #3E2723, #8D6E63);
+  color: #fff;
+}
+
+.nav-btn.primary {
+  background: linear-gradient(to right, #3E2723, #8D6E63);
+  color: #fff;
+}
+
+.start-btn {
+  width: 100%;
+  padding: 14px;
+  border-radius: 16px;
+  border: none;
+  background: linear-gradient(to right, #3E2723, #8D6E63);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Retry button – same style but controlled width */
+.retry-btn {
+  padding: 12px 22px;
+  border-radius: 14px;
+  border: none;
+  background: linear-gradient(to right, #3E2723, #8D6E63);
+  color: #fff;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+
+.result {
+  text-align: center;
+}
+
+.score-text {
+  margin-top: 20px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+p{
+  margin-top: 20px;
+}
+.loader-img img {
+  width: 80px;
+  display: block;
+  margin: auto;
+}
