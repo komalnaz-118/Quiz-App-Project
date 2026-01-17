@@ -136,3 +136,62 @@ p{
   display: block;
   margin: auto;
 }
+
+
+
+
+
+
+@media (max-width: 768px) {
+  .quiz-app {
+    max-width: 420px;
+  }
+
+  h1 {
+    font-size: 22px;
+  }
+
+  .quiz-card {
+    padding: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  .quiz-app {
+    max-width: 100%;
+    padding: 12px;
+  }
+
+  h1 {
+    font-size: 20px;
+    margin-bottom: 12px;
+  }
+
+  .quiz-card {
+    padding: 16px;
+    border-radius: 16px;
+  }
+
+  .question-text {
+    font-size: 14px;
+  }
+
+  .option {
+    padding: 10px;
+    font-size: 14px;
+  }
+
+  .nav-btn {
+    padding: 8px 14px;
+    font-size: 14px;
+  }
+
+  .start-btn {
+    padding: 12px;
+    font-size: 15px;
+  }
+
+  .retry-btn {
+    width: 100%;
+  }
+}
